@@ -22,7 +22,7 @@ Point cloud: 695000 points per second
 
 - There are topics which can be used, but they could be different in the J8 robot due to the use of the husky robot.
 
-# Supervised Learning of Natural-Terrain Traversability with Synthetic 3D Laser Scans
+# 3. Supervised Learning of Natural-Terrain Traversability with Synthetic 3D Laser Scans
 - This is a paper to obtain the traversability of a terrain with 3D scanners with the robot Andabata.
 - A NN is trained to detect the ground instead of programming fixed metrics.
 - Vector support machine is used to detect rural roads with stereo vision.
@@ -46,4 +46,16 @@ Point cloud: 695000 points per second
 Eigenvectors are used to know the direction of the "length, width and height", the 3 principal directions of the reduced point cloud.
 Eigenvalues are used to know how long are those principal directions of the reduced point cloud.
 
-(INICIANDO PAGINA 5 ME HE QUEDADO)
+## Supervised learning techniques
+- Decision trees
+- Gaussian Naive Bayes
+- KNN
+- Linear support vector machine
+- Bagged Decision trees
+- Random forest
+- Gradient boosted trees
+
+
+
+# 4. Reinforcement and Curriculum Learning for Off-Road Navigation of an UGV with a 3D LiDAR.
+
